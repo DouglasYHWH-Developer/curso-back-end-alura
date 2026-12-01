@@ -25,6 +25,7 @@ app.get('/livros', (req, res) =>{
 
 app.post("/livros", (req, res) =>{
     livros.push(req.body);
+    res.status(201).send("Livro cadastrado com sucesso")
 });
 
 
