@@ -55,3 +55,6 @@ app.delete("/livros/:id", (req, res) =>{
 });
 
 export default app;
+
+
+// mongodb+srv://ndouglasuzumaki_db_user:lTZCbOY9ybxgt74b@cluster0.egenbef.mongodb.net/livraria
