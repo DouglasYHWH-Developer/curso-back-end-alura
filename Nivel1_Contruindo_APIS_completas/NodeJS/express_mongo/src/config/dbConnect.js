@@ -1,7 +1,8 @@
-import mongoose from "mongoose";
+import mongoose, {mongo} from "mongoose";
 
 async function conectaNaDatabase(){
-    mongoose.connect("mongodb+srv://ndouglasuzumaki_db_user:lTZCbOY9ybxgt74b@cluster0.egenbef.mongodb.net/livraria");
+    mongoose.connect(process.env.DB_CONNECTION_STRING);
+    
     return mongoose.connection;
 } 
 
